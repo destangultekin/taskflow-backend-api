@@ -1,0 +1,13 @@
+{
+  "name": "taskflow-backend-api",
+  "version": "1.0.0",
+  "description": "TASKFLOW - Görev ve Proje Yönetim Sistemi REST API (Node.js & Express.js)",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "node --watch src/app.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
